@@ -23,32 +23,32 @@ The Architecture consists mainly of four components:
 
 3. The website renders the placeholders where the Micro-frontends views should be displayed inside the page using the **Nova Directive**.
 
-4. The website sends back the HTML generated to **Nova proxy**.
+4. The website sends back the HTML generated to **Nova Proxy**.
 
-5. **Nova proxy** parses the HTML to gather all the information necessary to request the Micro-frontend views.
+5. **Nova Proxy** parses the HTML to gather all the information necessary to request the Micro-frontend views.
 
 ![](https://cdn-images-1.medium.com/max/1600/1*ZuVSjQj8b7kFx1Z9MrvHEQ.png)
 
-6. Nova Proxy makes a batch request to the Nova Cluster to get all the Micro-frontend views.
+6. **Nova Proxy** makes a batch request to the **Nova Cluster** to get all the Micro-frontend views.
 
-7. Nova Cluster creates a batch request for each involved Micro-frontend.
+7. **Nova Cluster** creates a batch request for each involved Micro-frontend.
 
-8. Nova Cluster makes a batch request to each Micro-frontend in parallel.
+8. **Nova Cluster** makes a batch request to each Micro-frontend in parallel.
 
 ![](https://cdn-images-1.medium.com/max/2000/1*Pk_gQwR1fX4GeYrcGu6TFA.png)
 
 9. The Micro-frontends can gather all the necessary data to render the views from an external data source like a Rest API or GraphQL.
 
-10. The Micro-frontends server-side render the views using the Hypernova Binding based on the gathered data or using the one provided by the Nova Cluster.
+10. The Micro-frontends server-side render the views using the **Hypernova Bindings** based on the gathered data or using the one provided by the **Nova Cluster**.
 
-11. The Micro-frontends send back the rendered views to Nova Cluster.
+11. The Micro-frontends send back the rendered views to **Nova Cluster**.
 
 ![](https://cdn-images-1.medium.com/max/1600/1*-OVyjBSDVBXIBBWqjjhoFA.png)
 
-12. Nova Cluster aggregates the Micro-frontends responses and sends them back to Nova Proxy.
+12. **Nova Cluster** aggregates the Micro-frontends responses and sends them back to **Nova Proxy**.
 
-13. Nova Proxy replaces the placeholders with the HTML of the successful results and keeps the placeholders for the failed ones in order to enable the client-side scripts renderer the views in the browser as a fallback.
+13. **Nova Proxy** replaces the placeholders with the HTML of the successful results and keeps the placeholders for the failed ones in order to enable the client-side scripts renderer the views in the browser as a fallback.
 
-14. Nova proxy sends back the page to the user.
+14. **Nova Proxy** sends back the page to the user.
 
 15. On the browser, JavaScript is used to progressively enhance the application and make it dynamic.
