@@ -4,3 +4,4 @@
 * [Svelte](https://github.com/ara-framework/hypernova-svelte)
 * [Preact](https://github.com/ara-framework/hypernova-preact)
 * [Hyperapp](https://github.com/ara-framework/hypernova-hyperapp)
+* [RE:DOM](https://github.com/ara-framework/hypernova-redom)
